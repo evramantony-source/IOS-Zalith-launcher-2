@@ -1,6 +1,7 @@
 // Based on: https://blog.xpnsec.com/restoring-dyld-memory-loading
 // https://github.com/xpn/DyldDeNeuralyzer/blob/main/DyldDeNeuralyzer/DyldPatch/dyldpatch.m
 
+#include <mach/mach.h>
 #import <Foundation/Foundation.h>
 
 #include <dlfcn.h>
